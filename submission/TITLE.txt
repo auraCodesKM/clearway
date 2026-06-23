@@ -1,0 +1,5 @@
+Clearway — Targeted Parking-Enforcement Intelligence for Bengaluru Traffic Police
+
+(alternates:)
+• Clearway: From Reactive Patrols to Impact-Targeted Parking Enforcement
+• Clearway — Detect, Quantify & Deploy: AI Parking-Congestion Intelligence for BTP

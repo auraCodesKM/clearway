@@ -1,0 +1,15 @@
+{
+  "tickets": 298450,
+  "hotspots_significant": 911,
+  "cells_total": 6805,
+  "window_days": 150,
+  "date_range": "2023-11-10 to 2024-04-08",
+  "veh_hours_per_day": 917.0,
+  "inr_crore_per_year": 6.7,
+  "assumptions": {
+    "DELAY_MIN_PER_IMPACT_UNIT": 90.0,
+    "VALUE_OF_TIME_INR_PER_HR": 200.0,
+    "note": "Illustrative, ticketed-only, assumption-driven. No fabricated absolute congestion \u2014 figure scales transparently with the two sliders above. Ranking does not depend on these."
+  },
+  "crit_source": "osm"
+}
